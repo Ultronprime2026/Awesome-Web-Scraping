@@ -181,6 +181,7 @@ This document contains a list of libraries and resources for web scraping in Jav
 
 #### Proxy Integration
 - [Bright Data's proxy services](https://brightdata.com/proxy-types): A proxy network with over 72 million IPs offering premium residential, datacenter, mobile, and ISP proxies. Supports  state, country, ZIP, and ASN level targeting across 195 countries. Works with any HTTP client or scraping library [**Bright Data's solution**]
+- [IPLoop](https://iploop.io): A two-sided residential proxy platform with 44,000+ active nodes across 195+ countries. HTTP, SOCKS5, and HTTPS tunnel support. Node.js SDK: `npm install iploop` [**[IPLoop Node.js Docs](https://iploop.io/docs)**]
 
 #### CAPTCHA Solving
 

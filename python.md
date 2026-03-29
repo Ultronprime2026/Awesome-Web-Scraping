@@ -212,6 +212,7 @@ This document contains a list of libraries and resources for web scraping in Pyt
 
 #### Proxy Integration
 - [Bright Data's proxy services](https://brightdata.com/proxy-types): A proxy network with over 72 million IPs offering premium residential, datacenter, mobile, and ISP proxies. Supports  state, country, ZIP, and ASN level targeting across 195 countries. Works with any HTTP client or scraping library [**Bright Data's solution**]
+- [IPLoop](https://iploop.io): A two-sided residential proxy platform with 44,000+ active nodes across 195+ countries. HTTP, SOCKS5, and HTTPS tunnel support. Python SDK: `pip install iploop-sdk` [**[IPLoop Python Docs](https://iploop.io/docs)**]
 
 #### CAPTCHA Solving
 - [CAPTCHA Solver](https://brightdata.com/products/web-unlocker/captcha-solver): A rapid and automated CAPTCHA solver
